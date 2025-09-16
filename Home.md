@@ -15,4 +15,7 @@ git push origin master
 git clone <url to public repo of github> -- so no credentials asked. for enterprise we use private repo
 git checkout master
 git pull origin master. -- pulling in existing. different to git clone
-touch <file name>
+git checkout -b <new branch or existing branch name> --- switch between branches
+touch <file name>. ---- to add new file in Linux
+
+branching is a flow
