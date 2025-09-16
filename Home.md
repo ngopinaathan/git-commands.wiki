@@ -16,6 +16,11 @@ git clone <url to public repo of github> -- so no credentials asked. for enterpr
 git checkout master
 git pull origin master. -- pulling in existing. different to git clone
 git checkout -b <new branch or existing branch name> --- switch between branches
+git merge <myfeature branch name>
+git branch -d <branch name>.  --- d is for delete
+git push origin --delete <branch_name>.  --- to delete branch from remote
+git fetch
 touch <file name>. ---- to add new file in Linux
 
 branching is a flow
+
