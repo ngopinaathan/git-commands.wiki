@@ -14,6 +14,7 @@ git push -- push the code from local to remote
 git push origin <branch name>master
 git clone <url to public repo of github> -- so no credentials asked. for enterprise we use private repo
 git checkout master
+git remote -v
 git pull origin master. -- pulling in existing. different to git clone. bring changes from remote to work directory. includes job done by fetch
 git checkout -b <new branch or existing branch name> --- switch between branches
 git merge <myfeature branch name>
